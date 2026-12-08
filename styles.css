@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #eee;
+}
+
+.strona {
+  min-height: 100vh;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+}
+.lewy {
+  width: 280px;
+  flex-shrink: 0;
+}
+
+.prawy {
+  flex: 1;
+}
+
+h1 {
+  color: orange;
+  font-size: 36px;
+  margin: 10px 0;
+}
+
+h2 {
+  color: orange;
+  font-size: 20px;
+}
+
+.przycisk {
+  background: #222;
+  color: white;
+  border: 1px solid orange;
+  padding: 8px 14px;
+  margin: 5px;
+  cursor: pointer;
+}
+
+.przycisk:hover {
+  background: orange;
+  color: black;
+}
+
+.ciekawostka {
+  background: rgba(0, 0, 0, 0.4);
+  padding: 10px;
+  max-width: 500px;
+  margin: 15px auto;
+}
+
+.szukaj {
+  width: 100%;
+  max-width: none;
+  box-sizing: border-box;
+  padding: 8px;
+  margin-bottom: 20px;
+  background: #222;
+  color: white;
+  border: 1px solid #666;
+}
+
+.lista {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+.karta {
+  width: auto;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1px solid #666;
+}
